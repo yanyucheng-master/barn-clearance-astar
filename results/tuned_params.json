@@ -1,0 +1,155 @@
+{
+  "A*+DWA": {
+    "dwa": {
+      "w_clear": 1.6,
+      "w_path": 0.6,
+      "w_vel": 2.0
+    }
+  },
+  "A*+DWA+Adapt": {
+    "dwa": {
+      "w_clear": 1.6,
+      "w_path": 0.6,
+      "w_vel": 2.0
+    },
+    "prop": {
+      "lam": 1.0,
+      "sigma": 0.1,
+      "v_narrow": 1.5
+    }
+  },
+  "A*+DWA+Clear": {
+    "dwa": {
+      "w_clear": 1.6,
+      "w_path": 0.6,
+      "w_vel": 2.0
+    },
+    "prop": {
+      "lam": 1.0,
+      "sigma": 0.1,
+      "v_narrow": 1.5
+    }
+  },
+  "A*+DWA+Escape": {
+    "dwa": {
+      "w_clear": 1.6,
+      "w_path": 0.6,
+      "w_vel": 2.0
+    },
+    "prop": {
+      "lam": 1.0,
+      "sigma": 0.1,
+      "v_narrow": 1.5
+    }
+  },
+  "A*+PP": {
+    "pp": {
+      "k_curv": 1.0,
+      "lookahead": 0.6
+    }
+  },
+  "APF": {
+    "apf": {
+      "d0": 0.6,
+      "k_rep": 0.05
+    }
+  },
+  "DWA": {
+    "dwa": {
+      "w_clear": 0.5,
+      "w_head": 0.5,
+      "w_vel": 2.0
+    }
+  },
+  "Ours": {
+    "dwa": {
+      "w_clear": 1.6,
+      "w_path": 0.6,
+      "w_vel": 2.0
+    },
+    "prop": {
+      "lam": 1.0,
+      "sigma": 0.1,
+      "v_narrow": 1.5
+    }
+  },
+  "Ours-noAdapt": {
+    "dwa": {
+      "w_clear": 1.6,
+      "w_path": 0.6,
+      "w_vel": 2.0
+    },
+    "prop": {
+      "lam": 1.0,
+      "sigma": 0.1,
+      "v_narrow": 1.5
+    }
+  },
+  "Ours-noClear": {
+    "dwa": {
+      "w_clear": 1.6,
+      "w_path": 0.6,
+      "w_vel": 2.0
+    },
+    "prop": {
+      "lam": 1.0,
+      "sigma": 0.1,
+      "v_narrow": 1.5
+    }
+  },
+  "Ours-noEscape": {
+    "dwa": {
+      "w_clear": 1.6,
+      "w_path": 0.6,
+      "w_vel": 2.0
+    },
+    "prop": {
+      "lam": 1.0,
+      "sigma": 0.1,
+      "v_narrow": 1.5
+    }
+  },
+  "_meta": {
+    "code_hash": "90e0dccb41f84093",
+    "commit": "unknown",
+    "reused_tuning": [
+      "A*+DWA",
+      "A*+PP",
+      "APF",
+      "DWA",
+      "Ours"
+    ],
+    "tune_maps": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140,
+      150,
+      160,
+      170,
+      180,
+      190,
+      200,
+      210,
+      220,
+      230,
+      240,
+      250,
+      260,
+      270,
+      280,
+      290
+    ]
+  }
+}
