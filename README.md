@@ -28,7 +28,7 @@ python tools/diagnose_failures.py   # A*+DWA 失败回合的停止原因     -> 
 
 ## 复现时需要注意的细节
 
-- **计时起点**　论文第 2.1 节所说的“一致”仅限于上述设置和起终点等参数。[官方评测脚本](https://github.com/Daffan/the-barn-challenge/blob/bf5a226f6088ec96bf0d2dbee3253a8ea6119b83/run.py#L133-L151) 在机器人离开起点约 0.1 m 后开始计时。[本仿真](sim/episode.py) 从第一个控制周期开始计时。文中用时和得分用于同一仿真环境内的比较。
+- **计时起点**　[官方评测脚本](https://github.com/Daffan/the-barn-challenge/blob/bf5a226f6088ec96bf0d2dbee3253a8ea6119b83/run.py#L133-L151) 在机器人离开起点约 0.1 m 后开始计时。[本仿真](sim/episode.py) 从第一个控制周期开始计时。论文第 2.1 节说明了这一区别。所有方法采用同一起点计时，比较范围限于本仿真环境。
 - **失败诊断**　论文附录的三条命令用于调参、测试和分析。另运行 `python tools/diagnose_failures.py` 可生成第 4.6 节所用的诊断表。第 238 号地图中的 `max_forward_v = -1` 表示没有可行采样速度。
 - **配对统计**　完整方法和 A*+DWA 的 270 对得分中有 15 对差值非零。平均得分是描述性统计。Wilcoxon 符号秩检验使用逐地图的配对差值，报告的 p 值未做多重比较校正。表 2 的 4 次碰撞来自 2 张地图，统计范围是该表的 8 种路径跟踪变体。
 - **参考资料**　论文文献 [19] 的旋转控制器参数可查阅 [Nav2 官方仓库](https://github.com/ros-navigation/navigation2/blob/main/nav2_rotation_shim_controller/README.md)。
